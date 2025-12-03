@@ -1,0 +1,36 @@
+.article {
+    background-color: #1e1e1e;
+    padding: 1rem;
+    border-radius: 8px;
+    height: 30em;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border: 2px solid transparent; /* necessário para evitar “pular” no hover */
+    transition: all 0.3s ease;     /* suaviza o efeito */
+
+    &:hover {
+    border: 2px solid #ff9800;    /* cor da borda no hover */
+    transform: translateY(-5px);  /* opcional: card levanta um pouco */
+    box-shadow: 0 0 15px #ff9800; /* sombra mais forte */
+    }
+
+    img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 6px;
+        margin-bottom: 0.5rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+        margin: 0.5rem 0;
+        color: #ff9800;
+    }
+
+    p {
+        font-size: 0.9rem;
+        color: #fff;
+    }
+}
